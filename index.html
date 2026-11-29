@@ -101,6 +101,45 @@
     text-decoration: none;
     box-shadow: 0 6px 12px rgba(142, 151, 224, 0.4);
   }
+  .download {
+    text-align: center;
+    margin: -24px 0 48px;
+  }
+  .download-label {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 14px;
+    color: var(--ink-soft);
+    margin-bottom: 14px;
+  }
+  .store-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+  .store-btn {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 172px;
+    font-family: 'Nunito Sans', sans-serif;
+    color: #fff;
+    background: var(--wordmark);
+    border-radius: 14px;
+    padding: 10px 22px;
+    text-decoration: none;
+    box-shadow: 0 6px 14px rgba(107, 74, 99, 0.3);
+  }
+  .store-btn small { font-size: 11px; opacity: 0.85; }
+  .store-btn span { font-size: 18px; font-weight: 700; line-height: 1.2; }
+  .store-btn:hover, .store-btn:focus-visible { background: #57394F; }
+  .socials {
+    margin-top: 18px;
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 14px;
+    color: var(--ink-soft);
+  }
+  .socials a { color: var(--ink); font-weight: 700; text-decoration: none; }
   footer {
     text-align: center;
     margin-top: 20px;
@@ -122,6 +161,18 @@
     <span class="wordmark">PS</span>
   </div>
   <p class="tagline">People Sharing Personal Stories...<br /><strong>Anonymously</strong></p>
+
+  <section class="download">
+    <p class="download-label">Free on iPhone and Android</p>
+    <div class="store-buttons">
+      <a class="store-btn" href="https://apps.apple.com/us/app/id6821779905">
+        <small>Download on the</small><span>App Store</span>
+      </a>
+      <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.btelecomllc.ps">
+        <small>Get it on</small><span>Google Play</span>
+      </a>
+    </div>
+  </section>
 
   <section>
     <h2>Mission</h2>
@@ -152,8 +203,8 @@
     <h2>Who We Are</h2>
     <div class="card">
       <p>
-        PS is built by B-Telecom LLC, based in Texas. We're currently preparing PS for release
-        on iOS and Android — check back soon for links.
+        PS is built by B-Telecom LLC, based in Texas. PS is now available free on the App Store and
+        Google Play.
       </p>
     </div>
   </section>
@@ -162,6 +213,11 @@
     <h2>Get in Touch</h2>
     <p>Questions, feedback, or a story you'd like removed? We'd like to hear from you.</p>
     <a class="contact-email" href="mailto:ps.support@btelecomllc.com">ps.support@btelecomllc.com</a>
+    <p class="socials">
+      Follow PS on
+      <a href="https://www.instagram.com/ps.anonymous.stories/">Instagram</a> ·
+      <a href="https://www.tiktok.com/@ps.anonymous.stories">TikTok</a>
+    </p>
   </section>
 
   <footer>
